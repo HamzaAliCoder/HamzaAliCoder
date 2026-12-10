@@ -73,7 +73,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=jikZmKgA
 | Backend | Node.js, Express, REST APIs, Socket.IO, JWT authentication |
 | Data | MongoDB, PostgreSQL, MySQL |
 | Cloud and DevOps | AWS, Azure, Vercel, Docker, Nginx, GitHub Actions, CI/CD |
-| Quality and security | pytest, Hypothesis fuzzing, CodeQL, SARIF, Stripe webhooks, OWASP practices |
+| Quality and security | pytest, Hypothesis fuzzing, CodeQL, SARIF, rate limiting, secure HTTP headers, Stripe webhook verification |
 
 ---
 
