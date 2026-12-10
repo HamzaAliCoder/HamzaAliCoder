@@ -1,101 +1,70 @@
-# 👋 Hey, I'm Hamza Ali — Software Engineer
+## Hamza Ali
 
-🚀 Software Engineer focused on building scalable web applications and backend APIs.
+Software engineer in Manchester, UK. I build full-stack web platforms and developer tools, and I publish research on explainable machine learning.
 
-💻 I work with modern technologies including React, Node.js, TypeScript, and cloud-based architectures.
-
-🎓 MSc Computer Science — Ulster University (UK)
-
-🌍 Based in Manchester, United Kingdom
-
----
-
-## 🧠 Tech Stack
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
-![CI/CD](https://img.shields.io/badge/CI/CD-0A0A0A?style=for-the-badge)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express)
+- 🎓 **MSc Computer Science (Distinction)**, Ulster University, 2026 · **BSc Computer Science**, COMSATS University Islamabad
+- 💼 3 years as a software engineer: React, Node.js, TypeScript, MongoDB, cloud deployment
+- 🛠️ Founder and sole engineer of [Muslims Help Muslims](https://muslimshelpmuslims.co.uk), a live UK community-support platform
+- 🔍 Author of [**VeriLeak**](https://github.com/HamzaAliCoder/verileak), an open-source tool that checks whether redacted data is really gone from documents
 
 ---
 
-## 👨‍💻 Featured Projects
+### Featured work
 
-| Project | Description |
-|-------|-------------|
-| **AI-Enhanced Event Management Platform** | MERN stack system with budget filtering and intelligent event recommendations |
-| **Muslims Help Muslims** | Community platform connecting people offering help with those seeking support |
-| **Instagram Clone** | Social media platform built with MERN stack |
-| **Dating Mobile App** | React Native mobile application for modern matchmaking |
-| **Movie App** | Full-stack movie discovery platform using React & Node.js |
+#### [VeriLeak](https://github.com/HamzaAliCoder/verileak) · Python · Apache-2.0
+[![PyPI](https://img.shields.io/pypi/v/verileak?color=0b7285)](https://pypi.org/project/verileak/)
+[![CI](https://github.com/HamzaAliCoder/verileak/actions/workflows/ci.yml/badge.svg)](https://github.com/HamzaAliCoder/verileak/actions/workflows/ci.yml)
+[![Docs](https://img.shields.io/badge/docs-online-0b7285)](https://hamzaalicoder.github.io/verileak/)
 
----
+Finds what redaction missed. It verifies that sensitive values are absent from PDF, DOCX, JSON, CSV and text files. That includes places viewers don't show: earlier PDF revisions, metadata, annotations, attachments, form fields and tracked changes. It fails closed and never prints the values it finds.
 
-## 🧩 Algorithms & Coding Challenges
+```sh
+pipx install verileak
+verileak demo /tmp/verileak-demo
+```
 
-I regularly practice problem solving and algorithmic thinking using JavaScript and TypeScript.
+#### [Muslims Help Muslims](https://muslimshelpmuslims.co.uk) · TypeScript · production
+A community platform that connects people who need help with people who can offer it across the UK. It includes help requests, a directory of organisations and mosques, realtime chat and notifications, and a Stripe-billed membership tier. Built end to end and deployed on AWS (React + Vite, Node/Express, MongoDB Atlas, Socket.IO, Nginx). *Source is private.*
 
-Examples of topics I have worked on:
-
-- ForEach & Callbacks
-- Value vs Reference in JavaScript
-- Regular Expressions
-- Array Methods: `map`, `filter`, `reduce`, `splice`
-- Two Dimensional Arrays
-- Sorting Algorithms
-- Recursion Fundamentals
-- Data Structures Basics
-
-These exercises help strengthen logical thinking and improve my understanding of core programming concepts.
+#### Earlier projects
+| Project | Stack |
+|---|---|
+| [Instagram clone: frontend](https://github.com/HamzaAliCoder/HamzaAli-InstagramFrontEnd) · [backend](https://github.com/HamzaAliCoder/HamzaAli-InstagramBackend) | React, Node.js, Express, MongoDB |
+| [Portfolio site](https://github.com/HamzaAliCoder/hamza-ali-portfolio) ([live](https://hamza-ali-portfolio.vercel.app)) | TypeScript, React |
+| AI-enhanced event management platform *(private)* | MERN, recommendation logic |
 
 ---
 
-## 📜 Certifications
+### Research
 
-I actively continue learning through professional courses and certifications.
-
-Some areas I have completed certifications in include:
-
-- Full Stack Web Development
-- JavaScript Programming
-- React Development
-- Node.js Backend Development
-- Cloud Computing Fundamentals
-- Artificial Intelligence Basics
-
-You can view the full list of my certifications on LinkedIn:
-
-🔗 https://www.linkedin.com/in/hamza-ali-software-engineer/
+- **Hamza Ali**, Najm Us Sama, Muhammad Ibrahim. *REX-ASD: A Robust and Explainable Evaluation Protocol for Autism Spectrum Disorder Screening.* In: Intelligent Computing, Lecture Notes in Networks and Systems, Springer, 2026, pp. 429–448. [doi:10.1007/978-3-032-31755-1_28](https://doi.org/10.1007/978-3-032-31755-1_28)
+- **Hamza Ali**, Nasir Iqbal. *A Conversational Multi-agent Architecture for Constraint-Aware Event Planning.* In: Intelligent Computing, Lecture Notes in Networks and Systems, Springer, 2026, pp. 262–280. [doi:10.1007/978-3-032-31755-1_18](https://doi.org/10.1007/978-3-032-31755-1_18)
 
 ---
 
-## 📬 Connect With Me
+### Tools I use
 
-💼 **LinkedIn**  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hamza%20Ali-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hamza-ali-software-engineer/)
-
-🌐 **Portfolio**  
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-000?style=for-the-badge&logo=vercel)](https://hamza-ali-portfolio.vercel.app/)
-
-📧 **Email**  
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:alihamza.softeng@gmail.com)
-
-📧 **My Platform**  
-[![MHM](https://img.shields.io/badge/Portfolio-Visit%20Website-000?style=for-the-badge&logo=vercel)](https://muslimshelpmuslims.co.uk/feed)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 ---
+
+### Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hamza_Ali-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hamza-ali-software-engineer/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-hamza--ali--portfolio-000?style=flat-square&logo=vercel)](https://hamza-ali-portfolio.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-alihamza.softeng-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alihamza.softeng@gmail.com)
